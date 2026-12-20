@@ -6,4 +6,4 @@
 <br>
   <img src="https://64.media.tumblr.com/e1ee0b76d502b05ee65d2a4b39eb76c2/c0acb72209cec1de-e2/s400x600/857208b2002f9382d5140ad27a1dba1460c3ab41.png">
 </p>
-<p align="center"> remind me to finish this later </p>
+<p align="center"> carrd for info <a href="https://ventricain.carrd.co">[link]</a> </p>
